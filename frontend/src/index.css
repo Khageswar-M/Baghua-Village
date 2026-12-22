@@ -173,6 +173,7 @@ body {
   font-size: var(--text-body-md);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  padding-inline: 1.5em;
 }
 
 button,

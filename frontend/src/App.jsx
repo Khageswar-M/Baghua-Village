@@ -1,7 +1,10 @@
+import BaghuaSign from "./components/logo/BaghuaSign"
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <BaghuaSign/>
+    </div>
   )
 }
 

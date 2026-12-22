@@ -1,1 +1,216 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Raleway:wght@400;500;600;700&family=Source+Code+Pro:wght@400;500;600&display=swap');
+
 @import "tailwindcss";
+
+/* =========================================
+   RADHANAGAR HERITAGE - DESIGN TOKENS
+========================================= */
+
+:root {
+  /* Primary - Sindoor Vermilion */
+  --primary: #B3261E;
+  --on-primary: #FFFFFF;
+  --primary-container: #FFEDEA;
+  --on-primary-container: #410001;
+
+  /* Secondary - Marigold Gold */
+  --secondary: #D9A441;
+  --on-secondary: #271900;
+  --secondary-container: #FFEED9;
+  --on-secondary-container: #422C00;
+
+  /* Tertiary - Heritage Maroon */
+  --tertiary: #5A1220;
+  --on-tertiary: #FFFFFF;
+  --tertiary-container: #FFECED;
+  --on-tertiary-container: #40000F;
+
+  /* Surface & Background */
+  --surface: #F4F0E6;
+  --on-surface: #1C1C16;
+  --surface-container-lowest: #FFFFFF;
+  --surface-container-low: #FEFCF7;
+  --surface-container: #EAE5D9;
+  --surface-container-high: #E6E2D8;
+
+  /* Ink & Text */
+  --ink-black: #111111;
+  --on-ink-black: #FFFFFF;
+  --on-surface-variant: #605E57;
+
+  /* Borders */
+  --outline: #939188;
+  --outline-variant: #CAC6BD;
+
+  /* Semantic Colors */
+  --success: #1E6F50;
+  --on-success: #FFFFFF;
+  --warning: #9C6F08;
+  --on-warning: #060606;
+  --error: #BA1A1A;
+  --on-error: #FFFFFF;
+  --info: #2B5B84;
+  --on-info: #FFFFFF;
+
+  /* Typography */
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Raleway', sans-serif;
+  --font-mono: 'Source Code Pro', monospace;
+
+  /* Font Sizes */
+  --text-display-xl: 64px;
+  --text-display-lg: 48px;
+  --text-headline-lg: 36px;
+  --text-headline-md: 24px;
+  --text-title-lg: 20px;
+  --text-title-md: 16px;
+  --text-body-lg: 18px;
+  --text-body-md: 15px;
+  --text-body-sm: 13px;
+  --text-label-lg: 14px;
+  --text-label-sm: 12px;
+  --text-mono-md: 14px;
+
+  /* Spacing */
+  --gutter-xs: 4px;
+  --gutter-sm: 8px;
+  --gutter-md: 16px;
+  --gutter-lg: 24px;
+  --gutter-xl: 32px;
+
+  --section-md: 64px;
+  --section-lg: 96px;
+  --page-margin: 32px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-default: 16px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Motion */
+  --motion-state: 150ms ease-out;
+  --motion-card: 240ms cubic-bezier(0.2, 0, 0, 1);
+  --motion-carousel: 360ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* Layout */
+  --container-max-width: 1320px;
+}
+
+/* =========================================
+   TAILWIND V4 THEME MAPPING
+========================================= */
+
+@theme {
+  /* Colors */
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+
+  --color-tertiary: var(--tertiary);
+  --color-on-tertiary: var(--on-tertiary);
+  --color-tertiary-container: var(--tertiary-container);
+  --color-on-tertiary-container: var(--on-tertiary-container);
+
+  --color-surface: var(--surface);
+  --color-on-surface: var(--on-surface);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+
+  --color-ink-black: var(--ink-black);
+  --color-on-ink-black: var(--on-ink-black);
+  --color-on-surface-variant: var(--on-surface-variant);
+
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-error: var(--error);
+  --color-info: var(--info);
+
+  /* Fonts */
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-default: var(--radius-default);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-full: var(--radius-full);
+}
+
+/* =========================================
+   GLOBAL BASE STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--surface);
+  color: var(--on-surface);
+  font-family: var(--font-body);
+  font-size: var(--text-body-md);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+::selection {
+  background-color: var(--primary);
+  color: var(--on-primary);
+}
+
+/* =========================================
+   RESPONSIVE TYPOGRAPHY
+========================================= */
+
+@media (max-width: 768px) {
+  :root {
+    --text-display-xl: 32px;
+    --text-display-lg: 30px;
+    --text-headline-lg: 26px;
+    --page-margin: 16px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

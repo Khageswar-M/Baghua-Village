@@ -44,9 +44,9 @@ const NotificationDropdown = ({ notifications = [], onMarkAllRead }) => {
         aria-expanded={isOpen}
         aria-controls={panelId}
         aria-label={unread ? `Notifications, ${unread} unread` : "Notifications"}
-        className="relative flex h-7 w-7 cursor-pointer items-center justify-center rounded-full border text-stone-700 transition-colors hover:bg-stone-100 hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600 md:h-8 md:w-8 lg:h-9 lg:w-9"
+        className="relative rounded-full p-2 text-stone-700 transition-colors hover:bg-stone-100 hover:text-amber-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-600"
       >
-        <Bell aria-hidden="true" className="h-3.5 w-3.5 md:h-4 md:w-4 lg:h-4.5 lg:w-4.5" />
+        <Bell aria-hidden="true" className="h-5 w-5" />
         {unread > 0 && (
           <span
             aria-hidden="true"

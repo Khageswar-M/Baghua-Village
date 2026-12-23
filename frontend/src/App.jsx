@@ -1,10 +1,12 @@
-import BaghuaSign from "./components/logo/BaghuaSign"
+import { BrowserRouter } from "react-router-dom"
+
+import AppRoutes from "./components/routes/AppRoutes"
 
 const App = () => {
   return (
-    <div>
-      
-    </div>
+    <BrowserRouter>
+      <AppRoutes/>
+    </BrowserRouter>
   )
 }
 

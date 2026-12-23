@@ -1,6 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from "react";
 import { NavLink, useLocation } from "react-router-dom";
-// import { navigationItems } from "./navigationItems"; // adjust to your path
 import { navigationItems } from "../data/navigation";
 import NavDropdown from "./NavDropdown";
 

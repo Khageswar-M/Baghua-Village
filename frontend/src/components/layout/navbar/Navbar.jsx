@@ -1,29 +1,20 @@
-import { BaghuaLogo, BaghuaSign } from "../logo";
-import { TabAndDesktopNav } from "./components";
+import { BaghuaSign } from "../logo";
+import {BaghuaLogo} from "../logo";
+import { TabAndDesktopNav, NavButtons } from "./components";
 
 const Navbar = () => {
   return (
-    <nav
-      className="w-full bg-on-primary px-4 py-3 rounded-full mt-5 shadow flex flex-row items-center justify-between"
-    >
-
-      {/* Left */}
-      <div className="flex flex-row gap-2 items-center">
-        <BaghuaSign spotlight={false} className="w-10 md:w-12 xl:w-14"/>
-        <BaghuaLogo className="text-sm md:text-xl xl:text-2xl font-bold"/>
+    <header className="flex w-full items-center justify-between bg-on-primary px-4 py-3 shadow">
+      <div className="flex items-center gap-2">
+        <BaghuaSign spotlight={false} className="w-10 md:w-12 xl:w-14" />
+        <BaghuaLogo className="hidden text-xl font-bold md:block xl:text-2xl" />
       </div>
 
-      {/* Middle */}
-      <div>
-        <TabAndDesktopNav/>
-      </div>
+      <TabAndDesktopNav />
 
-      {/* Right */}
-      <div>
-        
-      </div>
-    </nav>
-  )
-}
+      <NavButtons />
+    </header>
+  );
+};
 
-export default Navbar
+export default Navbar;

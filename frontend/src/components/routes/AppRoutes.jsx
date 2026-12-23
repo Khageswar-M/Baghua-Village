@@ -23,6 +23,8 @@ const AppRoutes = () => {
             <Route path='/village' element={<Village />} />
             
             <Route path='/events' element={<Events />} />
+
+            <Route path='/puja' element={<Puja />} />
             
             <Route path='/notices' element={<Notices />} />
             

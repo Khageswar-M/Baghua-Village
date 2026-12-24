@@ -6,7 +6,7 @@ export const navigationItems = [
   },
   {
     label: "Village",
-    path: "/village",
+    path: "/",
     children: [
       {
         label: "About Village",
@@ -28,7 +28,7 @@ export const navigationItems = [
   },
   {
     label: "Puja",
-    path: "/puja",
+    path: "/",
     children: [
       {
         label: "Durga Puja",

@@ -41,14 +41,14 @@ const NavButtons = ({ notifications, onMarkAllRead, onLanguageChange }) => {
         type="button"
         onClick={toggleLanguage}
         aria-label={language === "en" ? "Switch to Odia" : "Switch to English"}
-        className={`flex h-7 cursor-pointer items-center rounded-md border border-black px-2 text-[11px] font-medium text-black md:h-8 md:text-xs lg:h-9 lg:px-3 lg:text-sm ${focusRing}`}
+        className={`flex h-7 cursor-pointer items-center rounded-md border border-black px-2 text-sm font-medium text-black md:h-8 md:text-xs lg:h-9 lg:px-3 lg:text-sm ${focusRing}`}
       >
         En/ଓଡ଼ିଆ
       </button>
 
       <Link
         to="/login"
-        className={`flex h-7 items-center rounded-full bg-stone-900 px-2.5 text-xs font-medium text-white transition-colors hover:bg-amber-800 md:h-8 md:px-3.5 lg:h-9 lg:px-4 lg:text-sm ${focusRing}`}
+        className={`flex h-7 items-center rounded-full bg-ink-black px-2.5 text-xs hover:shadow-2xl font-medium text-white transition-colors  md:h-8 md:px-3.5 lg:h-9 lg:px-4 lg:text-sm ${focusRing}`}
       >
         Login
       </Link>

@@ -88,7 +88,7 @@ const Navbar = () => {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-40 relative flex w-full items-center justify-between bg-on-primary px-4 py-3 shadow-sm transition-shadow"
+      className="sticky top-0 z-40 flex w-full items-center justify-between bg-on-primary px-4 py-3 shadow-sm transition-shadow"
     >
       <div data-nav className="flex items-center gap-2">
         {isMobile && (

@@ -1,14 +1,33 @@
-import { useRef } from "react";
+import { lazy, Suspense, useEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { BaghuaLogo, BaghuaSign } from "../logo";
 import { TabAndDesktopNav, NavButtons } from "./components";
+const MobileMenu = lazy(() => import("./components/MobileMenu"));
 
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 const Navbar = () => {
   const headerRef = useRef(null);
+
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia("(max-width: 767px)");
+
+    const handleChange = (event) => {
+      setIsMobile(event.matches);
+    };
+
+    handleChange(mediaQuery);
+
+    mediaQuery.addEventListener("change", handleChange);
+
+    return () => {
+      mediaQuery.removeEventListener("change", handleChange);
+    };
+  }, []);
 
   useGSAP(
     () => {
@@ -69,9 +88,14 @@ const Navbar = () => {
   return (
     <header
       ref={headerRef}
-      className="sticky top-0 z-40 flex w-full items-center justify-between bg-on-primary px-4 py-3 shadow-sm transition-shadow"
+      className="sticky top-0 z-40 relative flex w-full items-center justify-between bg-on-primary px-4 py-3 shadow-sm transition-shadow"
     >
       <div data-nav className="flex items-center gap-2">
+        {isMobile && (
+          <Suspense fallback={<div className="h-9 w-9 md:hidden" />}>
+            <MobileMenu appVersion={import.meta.env.VITE_APP_VERSION} />
+          </Suspense>
+        )}
         <BaghuaSign spotlight={false} className="w-10 md:w-12 xl:w-14" />
         <BaghuaLogo className="hidden text-xl font-bold md:block xl:text-2xl" />
       </div>
@@ -80,7 +104,7 @@ const Navbar = () => {
         <TabAndDesktopNav />
       </div>
 
-      <div data-nav>
+      <div >
         <NavButtons />
       </div>
     </header>

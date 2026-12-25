@@ -1,8 +1,8 @@
 const Title = () => {
   return (
     <h1 className="text-center font-display font-semibold
-                   text-4xl sm:text-5xl md:text-7xl lg:text-8xl
-                   leading-[1.15] tracking-tight">
+                   text-4xl sm:text-5xl md:text-7xl lg:text-9xl
+                   leading-snug lg:leading-none tracking-tight">
 
       <span className="block whitespace-nowrap">
         Where Every Year,

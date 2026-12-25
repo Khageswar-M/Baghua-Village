@@ -1,8 +1,10 @@
-import React from 'react'
+import { HeroSection } from "../features/home"
 
 const Home = () => {
   return (
-    <div>Home</div>
+    <div className="px-20">
+      <HeroSection />
+    </div>
   )
 }
 

@@ -1,4 +1,3 @@
-
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 
@@ -8,24 +7,27 @@ const renderLetters = (text, className = "") => {
       key={`${char}-${index}`}
       className="inline-block overflow-hidden align-bottom"
     >
-      <span
-        className={`title-char inline-block ${className}`}
-      >
+      <span className={`title-char inline-block ${className}`}>
         {char === " " ? "\u00A0" : char}
       </span>
     </span>
   ));
 };
 
-const Title = () => {
+const Title = ({ onComplete }) => {
   const titleRef = useRef(null);
+  const onCompleteRef = useRef(onComplete);
+  const completedRef = useRef(false); // <-- hook lives at component top level
+
+  onCompleteRef.current = onComplete;
 
   useLayoutEffect(() => {
-    const ctx = gsap.context(() => {
-      const letters = gsap.utils.toArray(".title-char");
+    const el = titleRef.current;
+    if (!el) return;
 
+    const ctx = gsap.context(() => {
       gsap.fromTo(
-        letters,
+        ".title-char",
         {
           yPercent: 110,
           opacity: 0,
@@ -37,11 +39,19 @@ const Title = () => {
           stagger: 0.035,
           ease: "power4.out",
           delay: 0.15,
+          clearProps: "transform",
+          onComplete: () => {
+            if (completedRef.current) return; // <-- guard inside onComplete
+            completedRef.current = true;
+            onCompleteRef.current?.();
+          },
         }
       );
-    }, titleRef);
+    }, el);
 
-    return () => ctx.revert();
+    return () => {
+      ctx.revert();
+    };
   }, []);
 
   return (

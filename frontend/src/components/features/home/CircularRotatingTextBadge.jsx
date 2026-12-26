@@ -29,7 +29,7 @@ const CircularRotatingTextBadge = ({
   const ringText = `${text}${text}`;
 
   return (
-    <section className="flex items-center justify-center w-full px-4">
+    <section className="flex items-center justify-center w-full">
       <div
         ref={containerRef}
         className="

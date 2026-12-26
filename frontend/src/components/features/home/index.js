@@ -1,2 +1,3 @@
 export {default as HeroSection} from './HeroSection';
-export {default as CircularRotatingTextSection} from './CircularRotatingTextBadge'
+export {default as CircularRotatingTextSection} from './CircularRotatingTextBadge';
+export {default as LargeHeroPhotoFloatingWhiteCard} from './LargeHeroPhotoFloatingWhiteCard';

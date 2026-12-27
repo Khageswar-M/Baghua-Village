@@ -1,4 +1,9 @@
-import { HeroSection, CircularRotatingTextSection, LargeHeroPhotoFloatingWhiteCard } from "../features/home"
+import { 
+  HeroSection, 
+  CircularRotatingTextSection, 
+  LargeHeroPhotoFloatingWhiteCard,
+  VillageApproach
+} from "../features/home"
 
 const Home = () => {
   return (
@@ -6,6 +11,7 @@ const Home = () => {
       <HeroSection />
       <CircularRotatingTextSection />
       <LargeHeroPhotoFloatingWhiteCard />
+      <VillageApproach/>
     </div>
   )
 }

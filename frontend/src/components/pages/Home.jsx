@@ -2,7 +2,8 @@ import {
   HeroSection, 
   CircularRotatingTextSection, 
   LargeHeroPhotoFloatingWhiteCard,
-  VillageApproach
+  VillageApproach,
+  VillageAtGlance
 } from "../features/home"
 
 const Home = () => {
@@ -11,7 +12,8 @@ const Home = () => {
       <HeroSection />
       <CircularRotatingTextSection />
       <LargeHeroPhotoFloatingWhiteCard />
-      <VillageApproach/>
+      <VillageApproach />
+      <VillageAtGlance />
     </div>
   )
 }

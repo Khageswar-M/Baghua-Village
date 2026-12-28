@@ -6,3 +6,7 @@ export {default as FloatingCard} from './largeHeroPhotoFloatingWhitCardComp/Floa
 
 export {default as AboutTheVillage} from './villageApproachComp/AboutTheVillage';
 export {default as HorizontalCarousel} from './villageApproachComp/HorizontalCarousel';
+
+export {default as VillageAtGlanceTitle} from './villageAtGlanceComp/VillageAtGlanceTitle';
+export {default as StatCards} from './villageAtGlanceComp/StatCards';
+export {default as VillageMap} from './villageAtGlanceComp/VillageMap'

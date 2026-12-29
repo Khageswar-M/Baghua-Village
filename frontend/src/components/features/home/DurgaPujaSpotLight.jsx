@@ -15,36 +15,39 @@ const DurgaPujaSpotLight = () => {
     const sectionRef = useRef(null)
 
     useGSAP(() => {
-        const items = gsap.utils.toArray(".spotlight-reveal")
+        const items = sectionRef.current?.querySelectorAll(".spotlight-reveal")
+        if (!items?.length) return
+
         const mm = gsap.matchMedia()
 
         mm.add("(prefers-reduced-motion: no-preference)", () => {
-            gsap.set(items, {
-                y: 28,
-                autoAlpha: 0,
-                force3D: true,
-            })
-
-            ScrollTrigger.create({
-                trigger: sectionRef.current,
-                start: "top 84%",
-                onEnter: () => {
-                    gsap.to(items, {
-                        y: 0,
-                        autoAlpha: 1,
-                        duration: 0.75,
-                        stagger: 0.14,
-                        ease: "power3.out",
-                        clearProps: "transform,opacity,visibility,willChange",
-                    })
+            gsap.fromTo(
+                items,
+                {
+                    y: 36,
+                    autoAlpha: 0,
                 },
-            })
+                {
+                    y: 0,
+                    autoAlpha: 1,
+                    duration: 0.75,
+                    stagger: 0.14,
+                    ease: "power3.out",
+                    clearProps: "transform",
+                    scrollTrigger: {
+                        trigger: sectionRef.current,
+                        start: "top 85%",
+                        once: true, // Ensures it plays once and stays visible
+                    },
+                }
+            )
         })
 
         mm.add("(prefers-reduced-motion: reduce)", () => {
             gsap.set(items, {
-                clearProps: "all",
-                opacity: 1,
+                autoAlpha: 1,
+                y: 0,
+                clearProps: "transform",
             })
         })
 
@@ -96,4 +99,4 @@ const DurgaPujaSpotLight = () => {
     )
 }
 
-export default DurgaPujaSpotLight
+export default DurgaPujaSpotLight;  

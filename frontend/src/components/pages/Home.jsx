@@ -3,7 +3,8 @@ import {
   CircularRotatingTextSection, 
   LargeHeroPhotoFloatingWhiteCard,
   VillageApproach,
-  VillageAtGlance
+  VillageAtGlance,
+  DurgaPujaSpotLight
 } from "../features/home"
 
 const Home = () => {
@@ -14,6 +15,7 @@ const Home = () => {
       <LargeHeroPhotoFloatingWhiteCard />
       <VillageApproach />
       <VillageAtGlance />
+      <DurgaPujaSpotLight />
     </div>
   )
 }

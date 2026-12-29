@@ -3,3 +3,4 @@ export {default as CircularRotatingTextSection} from './CircularRotatingTextBadg
 export {default as LargeHeroPhotoFloatingWhiteCard} from './LargeHeroPhotoFloatingWhiteCard';
 export {default as VillageApproach} from './VillageApproach';
 export {default as VillageAtGlance} from './VillageAtGlance';
+export {default as DurgaPujaSpotLight} from './DurgaPujaSpotLight';

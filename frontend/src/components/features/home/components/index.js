@@ -9,4 +9,9 @@ export {default as HorizontalCarousel} from './villageApproachComp/HorizontalCar
 
 export {default as VillageAtGlanceTitle} from './villageAtGlanceComp/VillageAtGlanceTitle';
 export {default as StatCards} from './villageAtGlanceComp/StatCards';
-export {default as VillageMap} from './villageAtGlanceComp/VillageMap'
+export {default as VillageMap} from './villageAtGlanceComp/VillageMap';
+
+export {default as SpotLightTitleDesc} from './durgaPujaSpotLightComp/SpotLightTitleDesc';
+export {default as SpotLightImage} from './durgaPujaSpotLightComp/SpotLightImage';
+export {default as HightLightStrip} from './durgaPujaSpotLightComp/HighLightStrip';
+export {default as ArchiveButton} from './durgaPujaSpotLightComp/ArchiveButton';

@@ -4,7 +4,8 @@ import {
   LargeHeroPhotoFloatingWhiteCard,
   VillageApproach,
   VillageAtGlance,
-  DurgaPujaSpotLight
+  DurgaPujaSpotLight,
+  FoundersInLovingMemory
 } from "../features/home"
 
 const Home = () => {
@@ -16,6 +17,7 @@ const Home = () => {
       <VillageApproach />
       <VillageAtGlance />
       <DurgaPujaSpotLight />
+      <FoundersInLovingMemory />
     </div>
   )
 }

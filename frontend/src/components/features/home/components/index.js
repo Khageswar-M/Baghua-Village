@@ -15,3 +15,6 @@ export {default as SpotLightTitleDesc} from './durgaPujaSpotLightComp/SpotLightT
 export {default as SpotLightImage} from './durgaPujaSpotLightComp/SpotLightImage';
 export {default as HightLightStrip} from './durgaPujaSpotLightComp/HighLightStrip';
 export {default as ArchiveButton} from './durgaPujaSpotLightComp/ArchiveButton';
+
+export {default as TitleAndHeading} from './founderInLovingMemoryComp/TitleAndHeading';
+export {default as LovingMemories} from './founderInLovingMemoryComp/LovingMemories';

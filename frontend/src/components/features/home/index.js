@@ -4,3 +4,4 @@ export {default as LargeHeroPhotoFloatingWhiteCard} from './LargeHeroPhotoFloati
 export {default as VillageApproach} from './VillageApproach';
 export {default as VillageAtGlance} from './VillageAtGlance';
 export {default as DurgaPujaSpotLight} from './DurgaPujaSpotLight';
+export {default as FoundersInLovingMemory} from './FoundersInLovingMemory';

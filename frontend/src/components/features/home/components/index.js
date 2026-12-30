@@ -18,3 +18,7 @@ export {default as ArchiveButton} from './durgaPujaSpotLightComp/ArchiveButton';
 
 export {default as TitleAndHeading} from './founderInLovingMemoryComp/TitleAndHeading';
 export {default as LovingMemories} from './founderInLovingMemoryComp/LovingMemories';
+
+export {default as CurrentCommitteeTitleAndHeading} from './currentCommitteeComp/CurrCommitteeTitleAndHeading';
+export {default as FeaturedPresidentAndSecretary} from './currentCommitteeComp/FeaturedPresidentAndSecretary';
+export {default as OtherCommitteeRoles} from './currentCommitteeComp/OtherCommitteeRoles';

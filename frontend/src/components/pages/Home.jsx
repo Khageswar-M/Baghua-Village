@@ -5,7 +5,8 @@ import {
   VillageApproach,
   VillageAtGlance,
   DurgaPujaSpotLight,
-  FoundersInLovingMemory
+  FoundersInLovingMemory,
+  CurrentCommittee
 } from "../features/home"
 
 const Home = () => {
@@ -18,6 +19,7 @@ const Home = () => {
       <VillageAtGlance />
       <DurgaPujaSpotLight />
       <FoundersInLovingMemory />
+      <CurrentCommittee />
     </div>
   )
 }

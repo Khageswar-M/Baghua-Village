@@ -14,7 +14,7 @@ const MEMORIES = [
         image: "https://placehold.co/620x450/orange/white",
         title: "Founding Member",
         live: "1931 — 2012",
-        desc: "A respected founding member whose dedication and contributions helped establish our community's Durga Puja tradition."
+        desc: "A respected founding member whose dedication and contributions helped establish our community's Durga"
     },
     {
         id: 2,

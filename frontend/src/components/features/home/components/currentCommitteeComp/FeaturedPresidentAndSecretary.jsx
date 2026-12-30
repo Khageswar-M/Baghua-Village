@@ -133,7 +133,7 @@ const FeaturedPresidentAndSecretary = () => {
             <div className="
               w-full lg:w-36 xl:w-40
               shrink-0
-              aspect-[6/5] lg:aspect-[4/5]
+              aspect-6/5 lg:aspect-4/5
               overflow-hidden rounded-md
             ">
               <img

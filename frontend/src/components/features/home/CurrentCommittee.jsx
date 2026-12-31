@@ -6,7 +6,7 @@ import {
 
 const CurrentCommittee = () => {
   return (
-    <section className="p-7 rounded-md bg-primary-container shadow-lg mt-20">
+    <section className="p-7 rounded-md  mt-20">
         <CurrentCommitteeTitleAndHeading />
         <FeaturedPresidentAndSecretary />
         <OtherCommitteeRoles />
